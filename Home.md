@@ -1,1 +1,3 @@
 Welcome to the DBFrontRunnerAPI wiki!
+
+this wiki contains some questions we faced during creating this project...
